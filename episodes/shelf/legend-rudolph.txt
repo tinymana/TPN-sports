@@ -1,0 +1,14 @@
+kind: legend
+title: Wilma Rudolph
+sport: athletics
+panel c = card | Wilma Rudolph | Born: Tennessee, 1940 | As a child: Polio, and a leg brace | Rome, 1960: Three golds | Events: 100 m, 200 m, 4x100 m relay
+MICK (warm; act=lean): The Legend's Corner. If you've got children, call them in.
+* show c
+MICK (plain; look=screen): Wilma Rudolph was one of twenty-two children. She had polio when she was small, and she wore a brace on her leg for years. Doctors weren't sure she'd walk properly.
+* beat .9
+MICK (plain): In nineteen sixty, in Rome, she won the hundred metres, the two hundred metres and the relay. Three golds at one Games. The fastest woman in the world.
+MICK (tender; look=notes): And when her home town wanted to throw a parade, she said she'd come if everybody could come. Black and white, together. So they did.
+* hide
+MICK (tender): I complain a lot about my knee.
+* beat 1
+MICK (tender): I'll leave it there.

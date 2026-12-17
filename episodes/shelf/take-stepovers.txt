@@ -1,0 +1,17 @@
+kind: take
+title: The unnecessary stepover
+sport: football
+gag: stepovers
+memory: Mick called for a fee on every unnecessary stepover.
+panel h = headline | Mick's Take | One stepover is a skill. Five is a cry for help | Opinion
+MICK (stern; act=lean): This is Mick's Take, which means it's my opinion, and you're welcome to your own, wrong one.
+* show h
+MICK (plain): I want to talk about the stepover.
+MICK (disbelief; act=count): One stepover, fine. It's a question. Will I go left, will I go right. Two, he's thinking about it. Five? Five is a man who's lost his keys.
+* beat 1
+MICK (dry; look=screen): And the defender hasn't moved. Watch any defender. He's stood there, doing his shopping in his head.
+MICK (plain; act=chop): In my day you had one trick. You kicked it past him and ran. If you were quick, marvellous. If you weren't, at least everybody knew where they stood.
+* hide
+MICK (stern): So here's my proposal. First one's free. After that it's a pound a stepover, in a jar, and the jar goes to the groundsman.
+* beat .8
+MICK (dry; act=shrug): He'd be a millionaire by Easter.

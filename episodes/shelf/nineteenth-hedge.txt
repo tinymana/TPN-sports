@@ -1,0 +1,14 @@
+kind: nineteenth
+title: The short game
+sport: golf
+gag: golf
+memory: Mick has spent more on golf balls this year than on his kitchen.
+panel c = card | Mick's golf bag | Clubs: Fourteen | Clubs he trusts: One | Balls lost this month: He'd rather not say | Handicap: Yes
+MICK (warm; act=mug): The Nineteenth Hole. Golf advice, from a man who's been asked to stop.
+* show c
+MICK (plain; look=screen): Today, the short game. People worry about the long shots. The long shots are fine. You hit it, it goes away, you feel something. The trouble starts when you can see the flag.
+MICK (stern; act=count): Rule one. Relax your grip. Rule two. Keep your head still. Rule three. Tell nobody what you're aiming at.
+* beat .9
+MICK (dry): I was four under once. Unfortunately, that was four balls under a hedge.
+* hide
+MICK (tender; act=sigh): It's a beautiful game. It's just not beautiful near me.

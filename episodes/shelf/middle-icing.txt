@@ -1,0 +1,12 @@
+kind: middle
+title: Icing
+sport: hockey
+panel c = card | Icing | You: Behind the centre line | The puck: All the way past their goal line | Touched on the way: No icing | Short-handed in the NHL: You're excused
+MICK (warm): The Man in the Middle. Ice hockey this time, and a rule that sounds like a cake. Icing.
+* show c
+MICK (plain; look=screen; act=point): You're in trouble. You're in your own half. So you belt it the whole length of the rink and have a breather. That's icing, and they'll blow for it.
+MICK (plain): Back it comes, face-off at your end. And in the NHL you can't change your tired players first. So your breather's cost you your breather.
+* beat .8
+MICK (excited; act=nod): Unless you're a man down with somebody in the penalty box. Then you can belt it as far as you like. Which is the most sympathetic rule in sport.
+* hide
+MICK (dry): We'd a very similar system. We called it clearing it, and it was our entire way of life.

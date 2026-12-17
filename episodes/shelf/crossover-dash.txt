@@ -1,0 +1,10 @@
+kind: crossover
+title: Parking with Dash
+memory: Dash told Mick to leave for the match on Wednesday.
+MICK (plain; act=papers): Around the network. Dash does the traffic. He's a sock, he's had a lot of coffee, and he's given me some general advice for match days.
+MICK (dry; look=notes; act=count): One. Leave early. Two. Earlier than that. Three. If you can see the stadium, you've already gone wrong.
+* beat .8
+MICK (plain; act=gesture): And he's right, you know. Everybody in the world has the same plan. Park round the back, I know a place. Forty thousand people know a place.
+MICK (disbelief): I asked him, what about getting out afterwards? And he went very quiet. For a sock.
+* beat 1
+MICK (warm): Take the train. Take a book. Be nice to the stewards.

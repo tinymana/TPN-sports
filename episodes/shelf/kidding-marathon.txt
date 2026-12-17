@@ -1,0 +1,14 @@
+kind: kidding
+title: The worst marathon ever run
+sport: athletics
+panel c = card | Olympic marathon, 1904 | Where: St. Louis | First over the line: Had been in a car | Fourth place: Stopped for apples, had a nap
+MICK (warm; act=lean): You've Got to Be Kidding Me. St. Louis, nineteen oh four. The Olympic marathon. Get comfortable.
+MICK (plain): It's boiling hot. The roads are dust. There's almost no water.
+* show c
+MICK (plain; look=screen): First over the line, Fred Lorz. Big cheers. Except he'd got tired after nine miles and gone a good part of the way in a car. The car broke down, so he jogged the rest.
+* beat 1
+MICK (disbelief): A postman from Cuba, Felix Carvajal, ran it in cut-down trousers, stopped for some apples, the apples were rotten, so he had a lie down. And still came fourth.
+* beat .8
+MICK (dry; act=shrug): Fourth. After a nap.
+* hide
+MICK (plain): And people tell me the old days weren't better. They weren't. But nobody was ever bored.

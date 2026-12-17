@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TPN Sports with Mick Calder</title><meta name="description" content="Real scores and real sports news from every continent, hosted by a retired footballer made of felt. Live on The Puppet Network.">
+<meta property="og:title" content="TPN Sports with Mick Calder"><meta property="og:description" content="Every sport. Every continent. One puppet."><meta property="og:image" content="https://tinymana.github.io/TPN-sports/site/share.jpg"><meta name="theme-color" content="#050f2b"><link rel="icon" href="site/icon.png"><link rel="preload" as="font" type="font/woff2" href="studio/fonts/saira-latin-900-italic.woff2" crossorigin><link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<a class="skip" href="#scores">Skip to the scores</a>
+<header><a class="logo" href="./"><img src="studio/assets/logo.webp" width="1100" height="460" alt="TPN Sports"></a>
+  <nav aria-label="Sections"><a href="#live">Watch live</a><a href="#scores">Scores</a><a href="#news">News</a><a href="#map">World map</a><a href="#mick">Meet Mick</a></nav>
+  <label class="sw"><span class="sr">Other TPN channels</span><select id="channels"><option value="">TPN channels</option></select></label></header>
+<div id="ticker" aria-label="Scores ticker"><b id="tkcat">Scores</b><div id="tkrow"></div></div>
+<main>
+  <section id="live"><div id="screen"><iframe src="https://www.youtube.com/embed/live_stream?channel=UCI9K4DGdmTJX9vSfUr18tlA&amp;autoplay=1&amp;mute=1" title="The Puppet Network, live" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="now"><h1>Every sport. Every continent. One puppet.</h1><p>Mick Calder shares the network with the other puppets, so if somebody else is on, he’ll be along.</p><div class="row"><a class="btn red" href="https://www.youtube.com/@watchtpn/live">Watch on YouTube</a><a class="btn" href="studio/?demo">Try a sample show</a></div><h2>Latest results</h2><ul id="latest" class="mini"></ul></div></section>
+  <section id="scores"><div class="bar"><h2>Scores and fixtures</h2><div class="tabs" role="group" aria-label="Day" id="days"><button data-d="-1" aria-pressed="false">Yesterday</button><button data-d="0" aria-pressed="true">Today</button><button data-d="1" aria-pressed="false">Tomorrow</button></div></div>
+    <div class="sports" role="group" aria-label="Sport" id="sports"></div>
+    <div class="filters"><label>Country<select id="country"><option value="">Everywhere</option></select></label><label>Time zone<select id="zone"></select></label><label>Find a team<input id="find" type="search" autocomplete="off"></label><button id="favs" aria-pressed="false">☆ My teams only</button></div>
+    <p id="status" role="status"></p><div id="board"></div></section>
+  <section id="map"><div class="bar"><h2>Where it’s happening</h2><p id="mapsay">Tap a light to see what’s on there.</p></div><canvas id="world" width="1600" height="720" role="img" aria-label="World map of today’s sport"></canvas><div id="places" class="sports"></div></section>
+  <section id="news"><h2>Sports news</h2><div id="stories"></div></section>
+  <section id="mick"><div class="pic"><img src="site/pile.webp" alt="Mick Calder, a bearded puppet in a navy suit, leaning on a pile of sports balls" width="1100" height="1100" loading="lazy"></div><div><h2>Meet Mick Calder</h2><p class="lead">Seventeen years a professional midfielder. One good knee.</p><p>Mick retired from football because of the knee, allegedly. He has opinions on stepovers, a long-running dispute with the studio coffee machine, and more runners-up medals than he can comfortably explain.</p><p>The scores are real and the news is real. The career is not. Big Dave isn’t real either, though Mick won’t hear it.</p></div></section>
+  <section id="shows"><h2>On the show</h2><div class="shows"><div><h3>The Scoreboard</h3><p>Results from everywhere, as they’re confirmed.</p></div><div><h3>Around the World in 90 Seconds</h3><p>One planet, one puppet, one breath.</p></div><div><h3>The Tactics Board</h3><p>Little men, big ideas, a large pen.</p></div><div><h3>The World’s Weirdest Sports</h3><p>Cheese rolling, treated like a World Cup final.</p></div><div><h3>Mick’s Take</h3><p>Opinion, clearly marked, loudly held.</p></div><div><h3>The Questionable Knee</h3><p>He could still take a penalty. One.</p></div></div><img class="wide" src="site/stadium.webp" alt="Mick in a headset with a TPN Sports microphone at a stadium at dusk" width="1672" height="941" loading="lazy"></section>
+</main>
+<footer><p>Scores and fixtures from <a href="https://www.thesportsdb.com">TheSportsDB</a> and <a href="https://www.openligadb.de">OpenLigaDB</a> (ODbL). News from Wikipedia’s <a href="https://en.wikipedia.org/wiki/Portal:Current_events">Current Events</a> (CC BY-SA 4.0) and the reports it links to. TPN Sports isn’t connected with any league, team or federation. No betting tips here, ever.</p><p><a href="https://www.thepuppet.network">The Puppet Network</a>, a Tiny Mana Studios production. The characters are original, and their voices and scripts are made with AI.</p></footer>
+<script type="module" src="site/site.js"></script>
+</body>
+</html>

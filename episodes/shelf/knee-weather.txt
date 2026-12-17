@@ -1,0 +1,13 @@
+kind: knee
+title: The knee predicts
+gag: knee
+memory: Mick's knee has been right about the weather four times running, according to Mick.
+MICK (whisper; look=knee): Hang on. Hang on. It's talking.
+* beat 1.2
+MICK (stern; look=cam; act=knee): It's The Questionable Knee. And it says rain.
+MICK (plain): I'm aware there's a perfectly good weather department on this network. Gus and Sunny. Lovely people. They've got maps. They've got a satellite.
+MICK (dry; act=lean): Have they got cartilage from nineteen ninety-eight? No.
+* sfx click
+* beat 1
+MICK (disbelief; look=knee): Two clicks. That's wind.
+MICK (warm; look=cam; act=nod): So if you're off to a match tonight, take a coat. And if it stays dry, I never said anything, and neither did he.

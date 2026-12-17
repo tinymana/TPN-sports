@@ -1,0 +1,16 @@
+kind: kidding
+title: 149 to nil
+sport: football
+panel n = number | 149–0 | Madagascar, 2002. Every one an own goal
+panel m = map | Madagascar | Madagascar@-18.9,47.5
+MICK (disbelief; look=notes): You've Got to Be Kidding Me. And I've checked this one, because I didn't believe it.
+* show m
+MICK (plain; look=screen): Madagascar, two thousand and two. A top-level match. One side's upset with a refereeing decision from their game before.
+MICK (plain): So they kick off. And they pass it back. And they put it in their own net.
+* beat .8
+MICK (disbelief): And then they do it again.
+* show n full
+MICK (grand): It finished a hundred and forty-nine nil. All of them own goals. The other team just stood there, presumably in silence.
+* beat 1.2
+* hide
+MICK (stern; act=count): Now I don't approve. But do the sums. Ninety minutes. That's one every thirty-six seconds. You've got to admire the fitness.

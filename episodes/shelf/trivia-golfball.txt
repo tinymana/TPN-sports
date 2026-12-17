@@ -1,0 +1,13 @@
+kind: trivia
+title: Why golf balls have dimples
+sport: golf
+gag: golf
+panel c = card | Omar asks | Question: Why does a golf ball have dimples? | Answer: A smooth one wouldn't go half as far
+MICK (dry; look=notes): Omar's Trivia Corner. Omar's the know-it-all across the corridor, and he sends me these whether I want them or not.
+* show c
+MICK (plain; look=screen): He asks, why does a golf ball have dimples? And I said, so it can look at you.
+* beat .9
+MICK (plain; act=point): Apparently, a smooth ball drags a great big pocket of slow air behind it. The dimples stir up the air right at the surface, so it clings on round the back, and the pocket gets smaller. Less drag. More hole.
+MICK (disbelief): A smooth one would go about half as far.
+* hide
+MICK (dry; act=shrug): So I've rung the shop, and asked if they do anything with more dimples.

@@ -1,0 +1,14 @@
+kind: take
+title: The people who travel
+gag: rainy_tuesday
+memory: Mick thinks every away supporter should get a hot drink and a handshake.
+panel h = headline | Mick's Take | The best people in sport are the ones on the coach home | Opinion
+MICK (warm; act=lean): Mick's Take, and I'm in a good mood, so enjoy it.
+* show h
+MICK (plain): We talk about the players. We talk about the managers. I want to talk about the person who took a day off work, sat on a coach for five hours, and watched their side lose.
+MICK (dry): In the rain. On a Tuesday. In January.
+* beat .8
+MICK (tender): And then clapped them off.
+MICK (plain; act=gesture): Doesn't matter what sport. Cricket in a cardigan, handball in a hall that smells of floor polish, ice hockey with no feeling in the feet. Somebody travelled.
+* hide
+MICK (stern): Every one of them should get a hot drink and a handshake. And if you're a player and you walk straight down the tunnel past them, have a word with yourself.

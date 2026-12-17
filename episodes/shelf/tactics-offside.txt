@@ -1,0 +1,17 @@
+kind: tactics
+title: The offside trap
+sport: football
+gag: big_dave
+memory: Big Dave once forgot to step up, and the whole trap went with him.
+panel a = tactics | offside | The offside trap
+* prop ball
+MICK (warm): The Tactics Board. Today, the offside trap, also known as four people agreeing on something.
+* show a
+MICK (plain; look=screen; act=point): The back four stand in a line. The ball's about to be played. And just before it is, all four step up together.
+MICK (excited; look=screen): The striker's now on his own, behind everybody, offside, with his arms out, telling the world he wasn't.
+* beat .8
+MICK (stern; act=count): It needs three things. Timing, talking, and trust.
+* hide
+MICK (dry): We had Big Dave. Lovely man. He'd step up about a minute later, like somebody leaving a theatre.
+MICK (disappointed; act=shake): So it wasn't a trap. It was a welcome.
+* prop globe

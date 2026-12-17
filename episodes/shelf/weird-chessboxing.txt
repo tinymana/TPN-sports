@@ -1,0 +1,12 @@
+kind: weird
+title: Chess boxing
+sport: combat
+panel c = card | Chess boxing | Format: Rounds of chess, then rounds of boxing | Win by: Checkmate, or knockout | Needed: A very particular sort of person
+MICK (disbelief; look=notes): I'm going to read this exactly as it's written. Chess. Boxing.
+* show c
+MICK (plain; look=screen; act=point): One round of chess. Bell. One round of boxing. Bell. Back to the chess. The same opponent, the same board, and considerably less idea what a bishop does.
+MICK (plain): You can win by checkmate. You can win by knockout. You can lose by sitting there with one eye shut, trying to remember whose horse that is.
+* beat 1
+MICK (stern; act=lean): And here's the beauty. If you're the better boxer, you want to hurry. If you're the better chess player, you want to survive. It's every argument I've ever had.
+* hide
+MICK (dry): Seventeen years in midfield, I got hit in the head and then asked to think. I never knew it was a sport.

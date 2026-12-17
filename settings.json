@@ -1,0 +1,25 @@
+{
+  "block_minutes": 30,
+  "buffer_minutes": 25,
+  "writer": "auto",
+  "daily_usd": 2,
+  "new_segments_per_day": 24,
+  "captions": false,
+  "comedy": true,
+  "speed": 1.0,
+  "approve_stories": false,
+  "sport_priority": {},
+  "region_priority": {},
+  "api_sports": [
+    "football",
+    "basketball",
+    "american_football",
+    "hockey",
+    "baseball",
+    "rugby"
+  ],
+  "api_sports_per_day": 100,
+  "non_commercial": false,
+  "demo": false,
+  "mode": "auto"
+}

@@ -1,0 +1,12 @@
+kind: weird
+title: Underwater hockey
+sport: field_hockey
+panel c = card | Underwater hockey | Also called: Octopush | Born: Southsea, England, 1954 | Players: Six a side in the water | The puck: Heavy, on the bottom of the pool
+MICK (grand): Underwater hockey. Also known as octopush, which is the best name in sport and I won't hear otherwise.
+* show c
+MICK (plain; look=screen; act=point): Six a side, at the bottom of a swimming pool, pushing a heavy puck about with a little stick. One breath at a time.
+MICK (plain): It was dreamed up in Southsea, in England, in the nineteen fifties, by divers who wanted something to do in the winter. Other people took up whist.
+* beat .9
+MICK (stern; act=chop): Now. You can't shout for it. You can't complain to the referee. You can't dive, or rather, you can't do anything else.
+* hide
+MICK (warm; act=nod): No talking, no arguing, and everybody's got to come up for air eventually. I'd bring that in across the board.

@@ -1,0 +1,13 @@
+kind: crossover
+title: Lenny and Hank have a theory
+gag: coffee_machine
+memory: Lenny and Hank believe all football pitches are the same football pitch.
+panel h = headline | This is not true | Lenny Leek says there is only one football pitch, and they move the crowd | FOILED!
+MICK (dry; act=sigh): Around the network. Lenny and Hank, from Foiled. One's a leek, one's a yeti, and they've been waiting outside my dressing room.
+* show h
+MICK (disbelief; look=screen): Their theory is that there's only one football pitch. In the world. And they move the crowd.
+* beat 1.1
+MICK (plain): I said, what about the weather? He said, exactly.
+MICK (stern; act=chop): I want to be clear that this is nonsense. I've played on a great many different pitches. I've been face down in most of them.
+* hide
+MICK (whisper; look=left; act=glance): They did say one thing about the coffee machine, mind you, that I'm going to look into.

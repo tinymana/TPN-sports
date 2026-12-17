@@ -1,0 +1,17 @@
+kind: knee
+title: One penalty
+sport: football
+gag: knee, penalty
+memory: Mick attempted to demonstrate a penalty and the knee intervened.
+* prop ball
+MICK (stern; act=lean): The Questionable Knee. I said last week I could still take a professional penalty, and the production team laughed. I heard it. It came through the wall.
+MICK (plain; act=gesture): So I'll show you. It's all in the run-up. Four steps. You don't look at the goalkeeper. You look at the corner you're not going to.
+* sfx crowd
+MICK (excited; act=fist): One. Two. Three.
+* sfx click
+* beat 1.8
+MICK (whisper; look=knee; act=knee): That was it.
+* beat 1.2
+MICK (plain; look=cam): It's fine. It does that. It's a conversational knee.
+MICK (dry; act=glance): It went in, by the way. In my head. Top corner.
+* prop globe

@@ -1,0 +1,15 @@
+kind: weird
+title: Bog snorkelling
+sport: water
+panel c = card | Bog snorkelling | Where: Llanwrtyd Wells, Wales | The pool: A trench cut in a peat bog | The distance: Two lengths of 60 yards | Not allowed: Proper swimming strokes
+panel m = map | Llanwrtyd Wells, Wales | Llanwrtyd Wells@52.11,-3.64
+MICK (grand; act=papers): To Wales, and the bog snorkelling.
+* show m
+MICK (plain; look=screen): Llanwrtyd Wells. They cut a trench through a peat bog, they wait for it to fill up with whatever bogs fill up with, and then people get in. On purpose.
+* show c
+MICK (plain; look=screen): Two lengths, sixty yards each. Snorkel on, flippers on, face in. And no proper swimming strokes allowed. You're to get by on flipper power and regret.
+* beat .9
+MICK (stern; act=chop): Visibility, nil. Temperature, Welsh. And they come from all over the world to do it.
+MICK (disbelief): I knew professionals who wouldn't train if the grass was long.
+* hide
+MICK (tender): Absolute respect. I'd shake them all by the hand. Once they'd had a wash.

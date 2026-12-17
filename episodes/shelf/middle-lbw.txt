@@ -1,0 +1,13 @@
+kind: middle
+title: Leg before wicket
+sport: cricket
+panel c = card | Leg before wicket | The question: Would it have hit the stumps? | Pitched outside leg: Not out | Hit the bat first: Not out | Then: Everybody shouts
+MICK (grand; act=lean): The Man in the Middle. And today we go into the deep end. Cricket. Leg before wicket.
+MICK (plain): The idea's fair enough. You've got three stumps and a bat. You're not allowed to use your leg as a spare one.
+* show c
+MICK (plain; look=screen; act=count): So the umpire asks. Did it hit the bat first? Not out. Did it bounce outside the line of leg stump? Not out. Was it going on to hit the stumps? Now we're talking.
+MICK (plain; look=screen): And did it strike him in line with the stumps. Unless he wasn't playing a shot, in which case it needn't have.
+* beat 1.2
+MICK (dry): I had that written down. I want you to know I had that written down.
+* hide
+MICK (warm): And the umpire has about a second and a half, with eleven people screaming at him. And he raises one finger. I think that's magnificent.

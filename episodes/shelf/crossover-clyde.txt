@@ -1,0 +1,12 @@
+kind: crossover
+title: A prayer for the bottom of the table
+memory: Reverend Clyde offered to bless the knee, for a fee.
+MICK (warm; act=lean): Around the network. The Reverend Clyde Clawford's been in touch. He's offering a prayer for long-suffering supporters, and I said, how long have you got?
+MICK (grand; look=notes): He writes, grant them patience. Grant them a left back.
+* beat .9
+MICK (dry): Amen.
+MICK (grand; look=notes; act=papers): Forgive them what they shouted from the stands, for they knew exactly what they were saying, and so did row F.
+* beat .8
+MICK (tender; look=cam): And if it be thy will, one good cup run. Just the one. So they can talk about it for thirty years.
+* beat 1
+MICK (plain; act=shrug): Then there's a telephone number, and it's nine ninety-nine a minute. So we'll leave it there.

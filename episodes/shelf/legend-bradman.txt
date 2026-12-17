@@ -1,0 +1,14 @@
+kind: legend
+title: The last innings of Don Bradman
+sport: cricket
+panel n = number | 99.94 | Don Bradman's Test batting average
+MICK (grand): The Legend's Corner. And a number.
+* show n full
+MICK (plain): Ninety-nine point nine four. That's what Don Bradman averaged with the bat in Test cricket. To give you an idea, if you average fifty, they talk about you for the rest of your life.
+* beat .8
+MICK (plain; act=lean): Nineteen forty-eight. The Oval, in London. His last Test innings. He needs four runs to finish with an average of a hundred. Four.
+MICK (plain): The crowd stands up for him. The England players give him three cheers.
+* beat 1.2
+MICK (tender): Second ball. Bowled. For nothing.
+* hide
+MICK (warm): And I think that's why we love it. If he'd got the four, it would be a hundred, and it would be a statistic. Ninety-nine point nine four is a story.

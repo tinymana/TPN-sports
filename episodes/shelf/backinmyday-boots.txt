@@ -1,0 +1,13 @@
+kind: backinmyday
+title: One pair of boots
+sport: football
+gag: rainy_tuesday
+memory: Mick's boots were black, and then they were brown, and then they were soup.
+MICK (stern): Back in My Day. Boots.
+MICK (disbelief; act=gesture): I saw a lad last week in a lime green left one and a pink right one. And I thought, he's got dressed in the dark. No. They sell them like that. They cost more than my first car.
+* beat .7
+MICK (warm): We had black. You could have black. They weighed the same as a small dog, and when it rained they weighed the same as a wet one.
+MICK (dry; act=knee): By January they weren't boots, they were soup. You laced up soup and you went out on a Tuesday night and you slid.
+* beat .9
+MICK (tender): I kept them, you know. They're in the garage. My wife's asked what the smell is.
+MICK (dry; act=shrug): It's a career, love.

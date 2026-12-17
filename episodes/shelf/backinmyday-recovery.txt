@@ -1,0 +1,12 @@
+kind: backinmyday
+title: Recovery
+gag: coffee_machine, big_dave
+memory: Mick says his old club's ice bath was a bath, in winter.
+MICK (dry; act=lean): Back in My Day. And this one's about recovery. They've got chambers now. A player has a light jog and they freeze him like a pea.
+MICK (plain; act=count): They've got special drinks. Special boots. Special trousers that squeeze you. I've an aunt who does that for nothing.
+* beat .8
+MICK (warm): We had a bath. One bath. Fourteen of us, and Big Dave always got in first, which was the end of the water.
+MICK (disbelief): And they've a man now who watches them sleep. It's his job. If I'd woken up and found a man with a clipboard, I'd have been on that bus in my pyjamas.
+* beat .9
+MICK (tender; look=mug; act=mug): Mind you. They can all still walk downstairs.
+MICK (dry): I'd have liked to keep stairs.

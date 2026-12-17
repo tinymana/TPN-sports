@@ -1,0 +1,17 @@
+kind: weird
+title: Wife carrying
+sport: extreme
+memory: Mick considers wife carrying a proper team sport.
+panel c = card | Wife carrying | Home: Sonkajärvi, Finland | The course: 253.5 metres | In the way: Two dry obstacles, one pool | First prize: Her weight in beer
+panel m = map | Sonkajärvi, Finland | Sonkajärvi@63.67,27.52
+MICK (grand): The wife carrying. Finland's gift to athletics, and to marriage guidance.
+* show m
+MICK (plain; look=screen): The spiritual home is a small town called Sonkajärvi, and I've been practising that in the car.
+* show c
+MICK (plain; look=screen; act=point): The course is two hundred and fifty-three and a half metres. Two obstacles on land, and one full of water, in case it was all getting too dignified.
+MICK (plain): She needn't be your own wife, you understand. The rules are broad-minded. But there's a minimum weight, and if you drop her there's a penalty.
+* beat .8
+MICK (dry; act=glance): I'd have thought the penalty arrives later, in the car.
+MICK (excited; act=gesture): Now, technique. The professionals use the Estonian carry. She hangs upside down on his back, legs over his shoulders, arms round his waist. It's fast, it's balanced, and it's no way to see a lake.
+* hide
+MICK (grand): First prize, her weight in beer. Which is the only prize in sport that gets better the harder you made it for yourself.

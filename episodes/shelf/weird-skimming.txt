@@ -1,0 +1,14 @@
+kind: weird
+title: Stone skimming
+sport: extreme
+panel c = card | Stone skimming | World championships: Easdale Island, Scotland | The kit: One flat stone | What counts: Distance, not bounces | Arena: A flooded quarry
+panel m = map | Easdale, Scotland | Easdale Island@56.29,-5.66
+MICK (warm; act=lean): Every one of you has done this next one, and every one of you thinks you're good at it.
+* show m
+MICK (plain; look=screen): Easdale Island, off the west coast of Scotland. An old slate quarry full of water. And round the edge of it, the finest stone skimmers on the planet.
+* show c
+MICK (plain; look=screen; act=point): The stone's got to bounce, but they don't count the bounces. They measure how far it goes. So it's the javelin, for people who like a beach.
+* beat .8
+MICK (stern): And there's nowhere to hide. One arm, one stone, dead quiet. Then either plip, plip, plip, plip. Or plop.
+* hide
+MICK (disappointed; act=sigh): I was a plop. I was a plop at under elevens and I'm a plop now.

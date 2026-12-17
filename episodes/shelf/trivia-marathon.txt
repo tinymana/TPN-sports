@@ -1,0 +1,12 @@
+kind: trivia
+title: Twenty-six miles and a bit
+sport: athletics
+panel c = card | Omar asks | Question: Why is a marathon 26 miles 385 yards? | Answer: London, 1908
+MICK (dry; look=notes; act=sigh): Omar's Trivia Corner. He's sent a diagram with this one. I've turned it over.
+* show c
+MICK (plain; look=screen): Why is a marathon twenty-six miles, three hundred and eighty-five yards? It's a fair question. Nobody picks that. That's a number you get when somebody moves a cone.
+MICK (plain; act=gesture): And that's about right. London, nineteen oh eight. They started it at Windsor Castle and finished it in the stadium, in front of the royal box. It just happened to come to that.
+* beat .8
+MICK (plain): A few years later they made that the official distance. For everybody. For ever.
+* hide
+MICK (disbelief; act=headinhands): So every person who's ever hit the wall at twenty-six miles, and still had three hundred and eighty-five yards to go. That's because of a chair.

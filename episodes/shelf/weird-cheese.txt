@@ -1,0 +1,18 @@
+kind: weird
+title: Cheese rolling
+sport: extreme
+gag: pronounce
+memory: Mick called the defending at the cheese rolling atrocious.
+panel c = card | Cheese rolling | Where: Cooper's Hill, Gloucestershire, England | The ball: One round Double Gloucester | The surface: A hill nobody should run down | The prize: The cheese
+panel m = map | Cooper's Hill, England | Gloucestershire@51.83,-2.16
+MICK (grand; act=lean): We now turn our attention to competitive cheese rolling. And I must warn viewers, some of the defending here is absolutely atrocious.
+* show m
+MICK (plain; look=screen): Cooper's Hill, Gloucestershire. A very steep hill. So steep that nobody really runs down it. They set off upright and arrive as luggage.
+* show c
+MICK (plain; look=screen; act=point): A round of Double Gloucester goes first. Then the competitors go after it. First one to the bottom wins.
+MICK (disbelief): In theory you're trying to catch the cheese. Nobody catches the cheese. The cheese is the quickest thing in it.
+* beat 1
+MICK (stern; act=count): Positives. Commitment, total. Nobody's rolling around pretending to be hurt. They're rolling around because they can't stop.
+* hide
+MICK (grand): And the winner takes home the cheese. Not a medal. Not a handshake. The actual cheese.
+MICK (dry; act=sigh): I've got a drawer full of runners-up medals and not one of them goes on toast.

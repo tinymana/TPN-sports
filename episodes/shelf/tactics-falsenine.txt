@@ -1,0 +1,14 @@
+kind: tactics
+title: The false nine
+sport: football
+panel a = tactics | falsenine | The false nine
+* prop ball
+MICK (plain; act=papers): The Tactics Board, and this one sounds like something you'd return to a shop. The false nine.
+* show a
+MICK (plain; look=screen; act=point): Your number nine's the striker. He stands up front next to the big centre half and they kick each other. Traditional.
+MICK (plain; look=screen): The false nine wanders off. Drops into the middle. And now the centre half's got a decision. Follow him, and leave a hole. Or stay, and mark nobody.
+MICK (excited; act=lean): And into that hole come the wide players. That's the trick of it. The danger isn't where the striker is. It's where he was.
+* beat .9
+* hide
+MICK (dry): I've left a lot of holes in my time. Nobody ever called it a system.
+* prop globe

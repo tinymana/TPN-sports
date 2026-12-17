@@ -1,0 +1,15 @@
+kind: nineteenth
+title: The paddle in the bag
+sport: golf
+gag: golf, pickleball
+memory: A pickleball paddle was found in Mick's golf bag. He says it belongs to a friend.
+MICK (plain; act=papers): The Nineteenth Hole. Now, some of you have written in about a photograph.
+* beat .9
+MICK (stern): It shows my golf bag. And in the golf bag, between the seven iron and the umbrella, there's what some of you are calling a pickleball paddle.
+MICK (plain; act=gesture): I'd like to clear that up. It's a friend's.
+* beat 1.3
+MICK (dry; look=left; act=glance): He's got the same initials.
+MICK (disbelief; look=cam): I don't play pickleball. I don't know where you'd even go. Tuesdays and Thursdays, half past nine, court three.
+* beat 1.6
+MICK (whisper): I've heard.
+MICK (stern; act=chop): Golf. This is a golf segment.

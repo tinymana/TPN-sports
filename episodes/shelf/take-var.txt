@@ -1,0 +1,15 @@
+kind: take
+title: Four minutes for an armpit
+sport: football
+gag: var
+memory: Mick has stopped speaking to VAR.
+panel h = headline | Mick's Take | If it takes four minutes, it wasn't clear, and it wasn't obvious | Opinion
+MICK (stern; act=cross): Mick's Take. My opinion, my desk.
+* show h
+MICK (plain): I'm not against getting things right. I want that on the record.
+MICK (disbelief; look=screen; act=point): But the words are clear and obvious. If four people need four minutes and a ruler, it wasn't clear, and I'll be honest with you, it wasn't obvious.
+MICK (dry): We've got grown adults drawing a line from a man's armpit. I've had that armpit. Nobody ever scored with it.
+* beat 1
+MICK (tender; look=notes): What I miss is the noise. Ball goes in, everybody goes mad, at once, no conditions. Now they cheer with one eye on a man holding his ear.
+* hide
+MICK (stern; act=chop): Give them thirty seconds. If you can't tell in thirty seconds, the goal stands, and we all go home and moan about it properly, like families.

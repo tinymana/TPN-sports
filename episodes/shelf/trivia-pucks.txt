@@ -1,0 +1,13 @@
+kind: trivia
+title: Frozen pucks
+sport: hockey
+gag: coffee_machine
+panel c = card | Omar asks | Question: Why do they freeze hockey pucks? | Answer: Warm rubber bounces
+MICK (plain; look=notes): Omar's Trivia Corner. This one's short, and I think he was cross.
+* show c
+MICK (plain; look=screen): Why do they freeze ice hockey pucks before a match?
+MICK (plain; act=point): Because it's rubber. Warm rubber bounces, cold rubber slides. So they keep a stack of them in a freezer, and swap them in as they warm up.
+* beat .9
+MICK (disbelief; look=mug; act=mug): Somebody's got a fridge next to the pitch, with one job, and it works.
+* hide
+MICK (stern; look=left): I'm looking at the coffee machine when I say that.

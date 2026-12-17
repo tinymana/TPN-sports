@@ -1,0 +1,14 @@
+kind: kidding
+title: The match that wouldn't end
+sport: tennis
+panel n = number | 11 h 5 min | John Isner v Nicolas Mahut, Wimbledon, 2010
+panel h = headline | The final set | 70–68 | Wimbledon, first round, 2010
+MICK (plain): You've Got to Be Kidding Me. Wimbledon, twenty ten. First round. John Isner against Nicolas Mahut. Court eighteen. Nobody's expecting much.
+* show n full
+MICK (disbelief): It lasted eleven hours and five minutes. Over three days.
+* show h
+MICK (plain; look=screen; act=point): The last set finished seventy games to sixty-eight. The scoreboard gave up at forty-seven all. It just stopped. It had a family.
+* beat 1
+MICK (tender): There's a plaque on the wall there now. And what I love is, they put both names on it.
+* hide
+MICK (dry; act=sigh): I get uncomfortable watching a film that long.

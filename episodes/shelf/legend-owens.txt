@@ -1,0 +1,12 @@
+kind: legend
+title: Jesse Owens
+sport: athletics
+panel c = card | Jesse Owens | Born: Alabama, 1913 | Games: Berlin, 1936 | Golds: 100 m, 200 m, long jump, 4x100 m relay
+MICK (grand): The Legend's Corner. And I'll take the jokes off for this one. Jesse Owens.
+* show c
+MICK (plain; look=screen): Berlin, nineteen thirty-six. He went to an Olympic Games staged to prove a hateful idea, and over a few days he won four gold medals in front of it.
+MICK (plain): The hundred metres. The two hundred. The long jump. The relay.
+* beat 1
+MICK (tender): And the German long jumper, Luz Long, who finished second, walked over and congratulated him in front of everybody. They stayed friends by letter.
+* hide
+MICK (tender): Then he came home, to a country where he still couldn't sit where he liked on a bus. So when people say keep sport simple, I think about him. It's never been simple. He just made it look it.

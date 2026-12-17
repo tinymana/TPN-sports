@@ -1,0 +1,16 @@
+kind: weird
+title: Kabaddi
+sport: multi
+memory: Mick tried holding his breath and saying kabaddi, and got as far as kabad.
+panel c = card | Kabaddi | Where: South Asia, and worldwide | Players: Seven a side | The job: Raid, tag, get home | The catch: One breath
+panel m = map | South Asia | India@21,78 | Bangladesh@23.7,90.4 | Pakistan@30.4,69.3
+MICK (warm): Now this isn't weird at all where it comes from. It's enormous. But if you're new to it, sit down. Kabaddi.
+* show m
+MICK (plain; look=screen): All over South Asia, and a good way beyond.
+* show c
+MICK (plain; look=screen; act=count): Seven a side. One of yours runs into their half, on his own. He's got to touch somebody and get back. They've got to stop him leaving. All seven of them.
+MICK (excited; act=lean): And he's got to do it on one breath. To prove it, he keeps saying the name of the game. Kabaddi, kabaddi, kabaddi.
+* beat .8
+MICK (dry): So it's tag. With wrestling. While singing.
+* hide
+MICK (disbelief): I had a go before we came on. I got as far as kabad.

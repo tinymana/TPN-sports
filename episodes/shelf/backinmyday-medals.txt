@@ -1,0 +1,14 @@
+kind: backinmyday
+title: The drawer
+gag: runners_up, career
+memory: Mick has either six or seven runners-up medals, and a disputed eighth.
+MICK (plain; act=papers): Somebody's written in to ask how many medals I won. Good question. Nice and direct.
+* beat 1.1
+MICK (plain; look=notes): It depends on what you mean by won.
+MICK (dry; act=count): I've got six runners-up medals. Seven. There's one that might be off a bottle.
+MICK (warm): People say, doesn't it bother you? And I say, do you know how good you've got to be to lose that many finals? You've got to keep getting there.
+* beat .8
+MICK (stern; act=chop): There are thousands of players who never lost a final in their lives. Nobody's ever heard of them.
+* beat .7
+MICK (tender; look=mug): I do sometimes open the drawer and have a look.
+MICK (dry): It jams. Anyway, enough about my career.

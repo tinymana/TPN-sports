@@ -1,0 +1,17 @@
+kind: tactics
+title: The low block and the counter
+sport: football
+panel a = tactics | lowblock | The low block
+panel b = tactics | counter | The counter-attack
+* prop ball
+MICK (dry; act=papers): The Tactics Board. Today, how to be a nuisance.
+* show a
+MICK (plain; look=screen; act=point): This is a low block. Two banks of people, sat deep, close together. You can have the ball. Have it. Pass it sideways. Take it for a walk.
+MICK (dry; look=screen): What you can't have is the middle. There's no room in there. It's a lift at lunchtime.
+* show b
+MICK (excited; look=screen): And then somebody misplaces one pass. Everybody's gone forward, there's nobody at home, and three of them are off like they've left the oven on.
+* beat .7
+* hide
+MICK (plain): People call it negative. I call it knowing what you've got.
+MICK (dry; act=shrug): What we'd got was not a lot.
+* prop globe

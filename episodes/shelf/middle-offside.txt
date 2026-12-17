@@ -1,0 +1,17 @@
+kind: middle
+title: Offside, once and for all
+sport: football
+gag: var
+panel a = tactics | offside | Offside, explained
+* prop ball
+MICK (stern; act=papers): The Man in the Middle, where we explain the rules so you can be angry accurately. Offside. Once and for all.
+* show a
+MICK (plain; look=screen; act=count): You're in an offside position if you're in their half, and you're nearer their goal line than both the ball and the second-last opponent.
+MICK (plain; look=screen): Second-last. People forget that. The goalkeeper's usually one of them. Usually.
+MICK (plain; act=gesture): It's judged when your team-mate plays the ball. Not when you get it. Not when you celebrate. When it's played.
+* beat .6
+MICK (plain): And being there's not enough. You've got to get involved. Stand there with your hands in your pockets and you're just a tourist.
+* hide
+MICK (warm): You can't be offside straight from a throw-in, a goal kick or a corner. There you are. You've learned something.
+MICK (dry; act=shrug): Now forget it all, because somebody's about to draw a line through his armpit.
+* prop globe

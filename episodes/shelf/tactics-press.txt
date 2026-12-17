@@ -1,0 +1,17 @@
+kind: tactics
+title: The press
+sport: football
+panel a = tactics | 433 | The 4-3-3
+panel b = tactics | press | The high press
+* prop ball
+MICK (warm; act=papers): The Tactics Board. I've been given little men again, and I've been told not to eat them.
+* show a
+MICK (plain; look=screen; act=point): Four at the back, three in the middle, three up top. You've seen it. It's tidy. It's a shape with a clean shirt on.
+* show b
+MICK (plain; look=screen): Now watch the front three. The other lot pass it back to the goalkeeper, and instead of going home, our three run at them. The middle shuffles up behind.
+MICK (excited; look=screen; act=chop): The idea's simple. Win it back close to their goal and you've only a short walk to score.
+* beat .7
+MICK (dry): The problem's also simple. If they get through the first line, you've got thirty yards of nothing, and a centre half with his life flashing before him.
+* hide
+MICK (dry; act=knee): I pressed once. Nineteen... anyway, the knee's never mentioned it since.
+* prop globe

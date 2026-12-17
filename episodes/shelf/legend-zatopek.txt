@@ -1,0 +1,13 @@
+kind: legend
+title: Emil Zátopek
+sport: athletics
+panel c = card | Emil Zátopek | From: Czechoslovakia | Helsinki, 1952: Three golds | Events: 5,000 m, 10,000 m, marathon | Marathons run before: None
+MICK (warm): The Legend's Corner. A runner who looked dreadful and was wonderful. I relate to half of that.
+* show c
+MICK (plain; look=screen): Emil Zátopek. Czechoslovakia. Helsinki, nineteen fifty-two. He wins the five thousand metres. He wins the ten thousand metres. And then he has an idea.
+MICK (disbelief; act=lean): He enters the marathon. He has never run a marathon.
+* beat 1
+MICK (excited): And he wins it. Nobody else has ever done all three at one Games.
+MICK (plain): He ran with his head rolling and his face screwed up as if somebody had stood on his foot. They told him about it. He said they weren't giving marks for looking nice.
+* hide
+MICK (warm; act=nod): That's going on my wall. Next to the knee.

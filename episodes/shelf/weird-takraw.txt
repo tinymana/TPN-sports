@@ -1,0 +1,17 @@
+kind: weird
+title: Sepak takraw
+sport: volleyball
+gag: pronounce
+memory: Mick pulled something just reading about sepak takraw.
+panel c = card | Sepak takraw | Where: Southeast Asia, and spreading | Players: Three a side | The court: Like badminton, with a net | Hands: Absolutely not
+panel m = map | Southeast Asia | Thailand@13.7,100.5 | Malaysia@3.1,101.7 | Indonesia@-6.2,106.8
+MICK (plain; act=papers): Sepak takraw. I said that right. I can see them in the gallery, they're furious.
+* show m
+MICK (plain; look=screen): It's huge right across Southeast Asia, and if you've never seen it, here's the idea. It's volleyball. With your feet.
+* show c
+MICK (plain; look=screen; act=count): Three a side, a net about the height of a person, and a small woven ball. Feet, knees, chest, head. No hands.
+MICK (excited; act=lean): And the way they win a point is a man jumps, turns upside down in the air, kicks the ball over the net from above his own head, and lands on his feet.
+* beat 1.1
+MICK (disbelief): On his feet. I can't put a sock on standing up.
+* hide
+MICK (grand): If we'd invented that, there'd be a statue on every roundabout.

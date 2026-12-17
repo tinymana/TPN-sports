@@ -1,0 +1,15 @@
+kind: tactics
+title: The pick and roll
+sport: basketball
+gag: football_name
+memory: Mick has admitted that basketball has some very good ideas.
+panel a = tactics | pickroll | The pick and roll
+MICK (warm): The Tactics Board goes indoors. Basketball, and the oldest good idea in it. The pick and roll.
+* show a
+MICK (plain; look=screen; act=point): One player's got the ball, and a defender in his face. So a team-mate comes and simply stands in the defender's way. Like a wardrobe. That's the pick.
+MICK (plain; look=screen): The player with the ball goes round the wardrobe. Two defenders panic. And the wardrobe turns, that's the roll, and runs to the basket on his own.
+MICK (excited; act=fist): Two people, one wall, and they've been doing it for donkey's years because nobody's properly solved it.
+* beat .7
+* hide
+MICK (whisper; act=glance): I'll say this quietly. It's very good, basketball.
+MICK (stern): I said quietly.

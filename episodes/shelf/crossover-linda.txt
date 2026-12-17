@@ -1,0 +1,14 @@
+kind: crossover
+title: A word from Miss Linda
+gag: pronounce
+memory: Miss Linda pulled a card for Mick's knee, and it was the Tower.
+panel h = headline | Just for fun | Miss Linda's predictions are entertainment. They are not tips, and she has never seen a league table | Deh Card Don't Lie
+MICK (warm): Around the network. Miss Linda's doing a show down the hall, with the tarot cards, and she's offered us a prediction for the weekend.
+* show h
+MICK (stern; look=screen): I'm obliged to say this is entertainment, and it's got nothing to do with the scores. Right.
+MICK (disbelief; look=notes): She says, somebody in a red shirt will disappoint somebody who loves them.
+* beat 1.1
+MICK (dry): I can't fault that. That's every week since nineteen seventy-four.
+* hide
+MICK (whisper; act=knee): She pulled one for the knee as well. It was the Tower.
+MICK (plain): I don't know what that means. She hugged me.

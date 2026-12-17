@@ -1,0 +1,12 @@
+kind: middle
+title: Fifteen, thirty, forty
+sport: tennis
+panel c = card | Tennis scoring | First point: 15 | Second point: 30 | Third point: 40 | Nothing at all: Love
+MICK (disbelief; look=notes): The Man in the Middle. A viewer asks, why does tennis count like that? Madam, I've been asking for forty years.
+* show c
+MICK (plain; look=screen; act=count): Fifteen. Thirty. And then forty. Not forty-five. Forty.
+MICK (plain): The popular story is a clock face. Fifteen, thirty, forty-five, and the forty-five got worn down to forty over the years because it was quicker to say. It's a lovely story, and nobody can prove it.
+* beat .7
+MICK (plain; act=gesture): And nothing is love. Some say that's from the French for an egg. The French say it isn't. So that's two nations not helping.
+* hide
+MICK (dry): Forty all isn't forty all either, it's deuce. And then you need two in a row. I've had simpler divorces described to me.

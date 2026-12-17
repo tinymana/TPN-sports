@@ -1,7 +1,7 @@
 {
 "gantry/__init__.py": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
 "gantry/board.py": "66cb49c2190da62c126b04a01dd6b1d51f222b68",
-"gantry/compose.py": "d358983ee3cb51a6506d061b97162de9fad8c0a8",
+"gantry/compose.py": "3c0c7de96b360ae31750840f3eb910d28866e658",
 "gantry/countries.json": "051e4c991d2ef667b77619ea04dd27a20b848ed6",
 "gantry/dashboard.html": "0de079facd8f7d3b6a5ec9e32b0014da38055c62",
 "gantry/demo.py": "16c4bb1c2b63da874198e7c353fb46d43e97d28c",
@@ -50,7 +50,7 @@
 "studio/assets/sfx/tick.mp3": "3b1c119f9a149b98024940549ac0624dd9fd9960",
 "studio/assets/sfx/whistle.mp3": "4598b3e88e831ea927bdfb5f8509111213448529",
 "studio/assets/sfx/whoosh.mp3": "0b25647e8265ef424663639702a3784b0175e6ae",
-"studio/demo/show.json": "1ecd9e421b91b02d230a21608ee60312fe973d79",
+"studio/demo/show.json": "2e5eaace263f60b8765bbaf9abea1ee92e636b65",
 "studio/fonts/saira-condensed-latin-500-normal.woff2": "9458755c941fc074682d07ef34bbfbb79dbc33ed",
 "studio/fonts/saira-condensed-latin-700-normal.woff2": "0bebd662da7fd8eeeaf81c1f73793b6cae06c448",
 "studio/fonts/saira-condensed-latin-ext-500-normal.woff2": "1c6e96a06ca21293a9d86c108b5a444f7137732b",

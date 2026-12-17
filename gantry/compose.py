@@ -54,7 +54,7 @@ class Desk:
     def welcome(s, now=None):
         now = now or time.time(); h = time.localtime(now).tm_hour; part = "morning" if 5 <= h < 12 else "afternoon" if h < 18 and h >= 12 else "evening" if h >= 18 and h < 23 else "night"; L = [mick(s.say("hello" + part, HELLO := B.HELLO[part]), "warm", "cam", "nod")]; a = s.room.awake(now)
         if len(a) > 1: L.append(mick(s.say("awake", B.AWAKE, a=place(a[0]), b=place(a[1])), "plain", "screen", "gesture"))
-        res = s.board.results(24, now); n, sp = len(res), len({e["sport"] for e in res}); pins = [p for p in (pin(e) for e in sorted(res + s.board.live(), key=lambda e: -e["weight"])[:14]) if p]; top = [p for p in s.room.stories(now) if p["kind"] in ("result", "news") and p["score"] > 2 and not p.get("grave")][:2]
+        res = s.board.results(24, now); n, sp = len(res), len({e["sport"] for e in res}); pins = list({p["label"]: p for p in (pin(e) for e in sorted(s.board.results(48, now) + s.board.live(), key=lambda e: -e["weight"])) if p}.values())[:14]; top = [p for p in s.room.stories(now) if p["kind"] in ("result", "news") and p["score"] > 2 and not p.get("grave")][:2]
         for p in top[:1]:
             if p.get("event"): e = s.board.get(p["event"]); L.append(mick(f"Coming up: {R.short(e['home'])} and {R.short(e['away'])} in the {e['comp_name']}." if e["home"] else f"Coming up: {e['name']}.", "plain", "cam", "lean"))
         L.append(mick(s.say("count", B.COUNT, n=n, s=sp) if n > 5 and sp > 2 else s.say("quiet", B.QUIET), "warm", "cam", "papers")); P = {"map": {"type": "map", "title": "Around the world right now", "pins": pins}}; return s.seg("welcome", [L[0], cue("show", "map"), *L[1:-1], cue("hide"), L[-1]], P)

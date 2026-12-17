@@ -4,7 +4,7 @@
 2. **The board** turns every answer into the same kind of event, joins up matches that two sources describe differently, and decides what can be said. It writes down every change.
 3. **The newsroom** scores each story: how big the competition is, how fresh, whether it's a final, a rivalry, close, or an upset by the league table, and whether it's been told. Then it picks a spread of sports and places.
 4. **The scheduler** builds half an hour at a time. A big story gets more room. With nothing to report, Mick's own programs carry the channel.
-5. **Scripts** are put together by code from the board. With a Claude key, the biggest stories get original commentary. A script is thrown out if it holds a number or a name that isn't in the facts, and a second model checks it before it airs.
+5. **Scripts** are put together by code from the board. Claude's extra commentary is switched off to save money (`new_segments_per_day` is 0). When it's on, a script is thrown out if it holds a number or a name that isn't in the facts, and a second model checks it before it airs.
 6. **The voice** is made on the PC. Each line is named by its words, so it's only recorded once.
 7. **The last check** happens as a part goes to air. A line about a match that has changed since it was written is dropped. Scores on graphics are read again at that moment.
 8. **The studio page** draws Mick, the set and the graphics live. The ticker has its own clock and its own data.
@@ -35,9 +35,9 @@ Copy a file from `episodes/shelf/` into `episodes/mine/` and change the words. I
 | | A month |
 |---|---|
 | Scores: TheSportsDB | $9 |
-| Claude, if you use it | about $20 at the usual 24 scripts a day. It can never pass $2 a day, which is about $60 |
+| Claude | nothing as it's set up now. If you turn its commentary on, it can never pass `daily_usd`, which is 25 cents a day |
 | Voices | nothing. They're made on your PC |
 | Website | nothing, on GitHub Pages |
 | The PC | one page in OBS and a small program. No extra computer |
 
-The Claude figure is an estimate from script length and December 2026 prices. The control room shows what's really been spent.
+The control room shows what's really been spent.

@@ -5,10 +5,10 @@ DEFAULT = {
     "block_minutes": 30,            # how long one programming block runs
     "buffer_minutes": 25,           # how much unseen, fully recorded feature material to keep ready
     "writer": "auto",               # auto: Claude writes when there's a key. off: the plain scripts and the line banks in this folder
-    "writer_model": "claude-sonnet-5-5",
+    "writer_model": "claude-haiku-5-5",    # the cheap one. claude-sonnet-5-5 writes better and costs twenty times as much
     "checker_model": "claude-haiku-5-5",
-    "daily_usd": 2,                 # the most Claude can spend in a day. Hard limit
-    "new_segments_per_day": 24,
+    "daily_usd": 0.25,              # the most Claude can spend in a day. Hard limit
+    "new_segments_per_day": 0,      # 0: every script comes from the real scores and the line banks, with no Claude. New ones are written in the Claude app
     "rerun_rest_hours": 10,         # how long before the same feature can air again, when there's a choice
     "captions": False,
     "comedy": True,                 # Mick's jokes between the facts

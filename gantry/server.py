@@ -48,7 +48,7 @@ def want():
     for s in segs:
         for l in s["lines"]:
             if spoken(l) and (n := voice.name(l)) not in seen: seen.add(n); L.append(l)
-    booth.want(L)
+    kept = {r["id"] for r in mem.segments()}; booth.want(L, {voice.name(l) for q in QUEUE if q["seg"].get("id") not in kept for l in q["seg"]["lines"] if spoken(l)})
 
 
 def honest(seg):
@@ -214,7 +214,7 @@ def writing_loop():
                     if seg:
                         with LOCK: q = next((q for q in QUEUE if q["seg"]["id"] == old["id"] and q["air"] != NOW["air"]), None); q and q.update(seg=seg)
                         want()
-                elif unseen() + (0 if SILENT or not booth.q else 8) < S["buffer_minutes"] and S["comedy"]: seg = write_one(writer.choose(mem, random.Random())); seg and (mem.add(seg, "claude"), want())
+                elif (SILENT or len(booth.q) < 60) and unseen() + (0 if SILENT or not booth.q else 8) < S["buffer_minutes"] and S["comedy"]: seg = write_one(writer.choose(mem, random.Random())); seg and (mem.add(seg, "claude"), want())
             writer.STATE["note"] = ""
         except writer.Broke as e: writer.STATE["note"] = str(e); wait = 600
         except Exception as e: writer.STATE["note"] = str(e)[:200]; oops(e); mem.say(f"The writers' room stopped for a minute. {str(e)[:160]}"); wait = 120

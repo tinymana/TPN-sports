@@ -11,7 +11,7 @@
 "gantry/registry.py": "394c067f2966a7a773a4315b5f179938fb4663cd",
 "gantry/schedule.py": "96f4033864cf65a092b3bab5a4e0121740f3244b",
 "gantry/script.py": "a0728e496def98562072aedfacdfb3c0bb537b7f",
-"gantry/server.py": "c25fd49f8b6bf4303118873ff667221b3627fabf",
+"gantry/server.py": "f5b286db8d041c6ae0a6307bccd51875147deaa2",
 "gantry/settings.py": "6f0deb153173631f1e91811543a9ce967cb78c34",
 "gantry/sources.py": "e2a4b8cd32e287cc2aa6bf0968b9e4729a369585",
 "gantry/sports.json": "ac5b4011596c3ce3675b4e6a107d3886840aed08",

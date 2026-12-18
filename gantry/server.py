@@ -100,6 +100,9 @@ def after(air):
             j = next((i for i, q in enumerate(QUEUE[:8]) if ready(q["seg"]) and q["seg"]["kind"] not in ("bumper", "final")), None)
             if j: QUEUE.insert(0, QUEUE.pop(j)); continue
             if spare: r = min(spare, key=lambda r: r["last"]); QUEUE.insert(0, {"air": f"sub-{int(time.time() * 10)}", "seg": r["body"]}); return QUEUE[0]
+            # Everything recorded has been on lately. Go round again, longest ago first, rather than sit on a title card. A new part goes in as soon as it's recorded
+            again = [r for r in mem.segments() if r["kind"] in schedule.FEATURES and ready(r["body"]) and honest(r["body"])]; again = [r for r in again if r["id"] != (NOW["seg"] or {}).get("id")] or again
+            if again: r = min(again, key=lambda r: r["last"]); QUEUE.insert(0, {"air": f"again-{int(time.time() * 10)}", "seg": honest(r["body"])}); return QUEUE[0]
             if DONE: return {"air": f"wait-{int(time.time() * 10)}", "seg": schedule.bumper([], random.Random())}      # never an empty studio
             return None
 
